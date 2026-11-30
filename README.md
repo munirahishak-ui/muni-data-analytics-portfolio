@@ -61,11 +61,9 @@ problems.
 
 | Project | Tools | Status |
 |---|---|---|
-| Sales & Revenue Analysis | Excel | Planned |
-| E-commerce Customer Analysis | SQL | Planned |
+| HDB Resale Price Analysis | Python, API, Power BI | Planned |
 | Singapore Weather Analysis | Python, API | Planned |
 | Contract Management Dashboard | Power BI | Planned |
-| Retail Sales & Inventory Analysis | Python, SQL, Power BI | Planned |
 
 ---
 
